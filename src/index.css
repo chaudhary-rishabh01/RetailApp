@@ -1,0 +1,38 @@
+
+.Header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Header img{
+    width: 120px;
+    height: 120px;
+    border-radius: 20px;
+}
+
+.Header input{
+  width: 200px;
+  height: 30px;
+}
+
+.ProductList{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.ProductCart{
+  display: flex;
+  padding: 20px;
+  flex-direction: column;
+}
+
+.ProductCart img{
+  width: 200px;
+  height: 200px;
+}
+.Cart{
+  display: grid;
+  font-style: italic;
+}
